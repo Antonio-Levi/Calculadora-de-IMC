@@ -1,0 +1,23 @@
+body {
+    text-align: center;
+    background-color: rgb(83, 136, 136);
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+body input{
+    border-radius: 5px;
+}
+
+body button{
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+body h1{
+    margin-bottom: 10px;
+}
